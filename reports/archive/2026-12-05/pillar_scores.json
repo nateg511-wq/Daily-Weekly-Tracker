@@ -1,0 +1,128 @@
+{
+  "asof": "2026-12-05",
+  "price": 42340.98,
+  "cycle_month": 31.54,
+  "tape": {
+    "weekly": -73.4,
+    "monthly": -75.5,
+    "quarterly": -16.9
+  },
+  "powerlaw": {
+    "fair": 147041,
+    "r2": 0.962,
+    "minus1sd": 73441,
+    "minus2sd": 36680,
+    "pct_vs_fair": -0.712,
+    "V": 84.7,
+    "fit_start_sensitivity": {
+      "2011": 136228,
+      "2012": 140916,
+      "2013": 123342,
+      "2015": 149838
+    }
+  },
+  "froth": {
+    "z": -0.87,
+    "asof": "2026-05-23",
+    "note": "robustness tilt only \u2014 Coin Metrics community data lags ~6 weeks"
+  },
+  "impact": 8,
+  "honesty_cap": 25,
+  "windows": {
+    "1mo": {
+      "window_months": 1,
+      "S": -41.4,
+      "P": 40,
+      "quality": 0.75,
+      "impact": 8,
+      "signal": -1.2000000000000002,
+      "analog": {
+        "score": 33.4,
+        "hit": "2/3",
+        "median_ret": 0.051,
+        "rets": [
+          -0.059,
+          0.051,
+          0.378
+        ]
+      },
+      "quality_basis": "835+ weekly bars, indicator agreement; edge modest by design"
+    },
+    "3mo": {
+      "window_months": 3,
+      "S": -19.4,
+      "P": 45,
+      "quality": 0.7,
+      "impact": 8,
+      "signal": -0.5599999999999999,
+      "analog": {
+        "score": 64.7,
+        "hit": "2/3",
+        "median_ret": 0.633,
+        "rets": [
+          -0.084,
+          1.341,
+          0.633
+        ]
+      },
+      "quality_basis": "monthly bars + analog sample thin (n=3) but unanimous"
+    },
+    "6mo": {
+      "window_months": 6,
+      "S": -3.3,
+      "P": 49,
+      "quality": 0.55,
+      "impact": 8,
+      "signal": -0.08800000000000001,
+      "analog": {
+        "score": 96.9,
+        "hit": "3/3",
+        "median_ret": 0.838,
+        "rets": [
+          0.546,
+          1.717,
+          0.838
+        ]
+      },
+      "quality_basis": "quarterly layer weakest; inputs can disagree in sign; analog windows flip (n=3)"
+    },
+    "1yr": {
+      "window_months": 12,
+      "S": 91.2,
+      "P": 73,
+      "quality": 0.6,
+      "impact": 8,
+      "signal": 2.208,
+      "analog": {
+        "score": 97.8,
+        "hit": "3/3",
+        "median_ret": 1.587,
+        "rets": [
+          1.392,
+          1.587,
+          1.603
+        ]
+      },
+      "quality_basis": "analogs 3/3 positive + power-law converge; n=3 is thin"
+    },
+    "3yr": {
+      "window_months": 36,
+      "S": 92.1,
+      "P": 73,
+      "quality": 0.5,
+      "impact": 8,
+      "signal": 1.84,
+      "analog": {
+        "score": 99.5,
+        "hit": "3/3",
+        "median_ret": 8.991,
+        "rets": [
+          21.848,
+          8.991,
+          4.227
+        ]
+      },
+      "quality_basis": "n=3, regime-unique tailwinds in analogs; halving effect may be attenuating"
+    }
+  }
+}
