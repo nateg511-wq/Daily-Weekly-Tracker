@@ -1,8 +1,8 @@
 {
   "asof": "2026-12-10",
   "price": 48409.65,
-  "score_set": "2026-12-05_draft",
-  "score_set_status": "draft",
+  "score_set": "2026-12-10_draft",
+  "score_set_status": "committed",
   "model": "equal-weight",
   "n_pillars": 5,
   "weight_each": 0.2,
@@ -13,10 +13,10 @@
         "CLARITY Act": -5.44,
         "Iran War Risk": -4.7,
         "Tokenization": 1.73,
-        "Fed & Macro": -2.58,
+        "Fed & Macro": -2.45,
         "Bitcoin TA": -1.08
       },
-      "master": -2.42,
+      "master": -2.39,
       "call": "Bear"
     },
     "3mo": {
@@ -24,10 +24,10 @@
         "CLARITY Act": -3.4,
         "Iran War Risk": -4.99,
         "Tokenization": 2.53,
-        "Fed & Macro": -4.08,
+        "Fed & Macro": -3.94,
         "Bitcoin TA": -0.45
       },
-      "master": -2.08,
+      "master": -2.05,
       "call": "Bear"
     },
     "6mo": {
@@ -35,10 +35,10 @@
         "CLARITY Act": -0.95,
         "Iran War Risk": -4.82,
         "Tokenization": 2.99,
-        "Fed & Macro": -2.18,
+        "Fed & Macro": -2.3,
         "Bitcoin TA": 0.0
       },
-      "master": -0.99,
+      "master": -1.02,
       "call": "Mild Bear"
     },
     "1yr": {
@@ -46,10 +46,10 @@
         "CLARITY Act": 2.88,
         "Iran War Risk": -2.29,
         "Tokenization": 3.49,
-        "Fed & Macro": -0.84,
+        "Fed & Macro": -1.08,
         "Bitcoin TA": 2.11
       },
-      "master": 1.07,
+      "master": 1.02,
       "call": "Mild Bull"
     },
     "3yr": {
@@ -57,28 +57,28 @@
         "CLARITY Act": 6.23,
         "Iran War Risk": 1.32,
         "Tokenization": 4.03,
-        "Fed & Macro": 0.83,
+        "Fed & Macro": 0.73,
         "Bitcoin TA": 1.84
       },
-      "master": 2.85,
+      "master": 2.83,
       "call": "Bull"
     }
   },
   "final_number": {
     "equal": {
-      "value": -0.31,
+      "value": -0.32,
       "call": "Neutral"
     },
     "horizon": {
-      "value": 0.28,
+      "value": 0.27,
       "call": "Neutral"
     }
   },
   "leave_one_out_final_equal": {
-    "CLARITY Act": -0.36,
-    "Iran War Risk": 0.38,
-    "Tokenization": -1.13,
+    "CLARITY Act": -0.37,
+    "Iran War Risk": 0.37,
+    "Tokenization": -1.14,
     "Fed & Macro": 0.05,
-    "Bitcoin TA": -0.51
+    "Bitcoin TA": -0.52
   }
 }
