@@ -1,6 +1,6 @@
 {
-  "asof": "2026-12-15",
-  "price": 45816.18,
+  "asof": "2026-12-16",
+  "price": 44166.37,
   "score_set": "2026-12-12_draft",
   "score_set_status": "draft",
   "model": "equal-weight",
@@ -47,9 +47,9 @@
         "Iran War Risk": -2.29,
         "Tokenization": 3.62,
         "Fed & Macro": -1.08,
-        "Bitcoin TA": 2.11
+        "Bitcoin TA": 2.21
       },
-      "master": 1.05,
+      "master": 1.07,
       "call": "Mild Bull"
     },
     "3yr": {
@@ -70,15 +70,15 @@
       "call": "Neutral"
     },
     "horizon": {
-      "value": 0.27,
+      "value": 0.28,
       "call": "Neutral"
     }
   },
   "leave_one_out_final_equal": {
-    "CLARITY Act": -0.36,
-    "Iran War Risk": 0.38,
+    "CLARITY Act": -0.35,
+    "Iran War Risk": 0.39,
     "Tokenization": -1.14,
-    "Fed & Macro": 0.06,
+    "Fed & Macro": 0.07,
     "Bitcoin TA": -0.51
   }
 }
