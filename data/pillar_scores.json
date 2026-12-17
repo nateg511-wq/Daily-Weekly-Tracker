@@ -1,24 +1,24 @@
 {
-  "asof": "2026-12-16",
-  "price": 43698.73,
-  "cycle_month": 31.9,
+  "asof": "2026-12-17",
+  "price": 45630.63,
+  "cycle_month": 31.93,
   "tape": {
-    "weekly": -74.0,
-    "monthly": -75.3,
-    "quarterly": -17.6
+    "weekly": -72.5,
+    "monthly": -73.7,
+    "quarterly": -16.3
   },
   "powerlaw": {
-    "fair": 147639,
+    "fair": 147692,
     "r2": 0.961,
-    "minus1sd": 73658,
-    "minus2sd": 36748,
-    "pct_vs_fair": -0.704,
-    "V": 83.9,
+    "minus1sd": 73677,
+    "minus2sd": 36754,
+    "pct_vs_fair": -0.691,
+    "V": 82.6,
     "fit_start_sensitivity": {
-      "2011": 136754,
-      "2012": 141353,
-      "2013": 123667,
-      "2015": 149918
+      "2011": 136801,
+      "2012": 141391,
+      "2013": 123695,
+      "2015": 149923
     }
   },
   "froth": {
@@ -31,83 +31,83 @@
   "windows": {
     "1mo": {
       "window_months": 1,
-      "S": -32.5,
+      "S": -31.2,
       "P": 42,
       "quality": 0.75,
       "impact": 8,
       "signal": -0.96,
       "analog": {
-        "score": 64.3,
+        "score": 65.1,
         "hit": "2/3",
-        "median_ret": 0.307,
+        "median_ret": 0.35,
         "rets": [
-          -0.233,
-          0.307,
-          0.343
+          -0.234,
+          0.35,
+          0.358
         ]
       },
       "quality_basis": "835+ weekly bars, indicator agreement; edge modest by design"
     },
     "3mo": {
       "window_months": 3,
-      "S": -19.2,
-      "P": 45,
+      "S": -4.9,
+      "P": 49,
       "quality": 0.7,
       "impact": 8,
-      "signal": -0.5599999999999999,
+      "signal": -0.11199999999999999,
       "analog": {
-        "score": 64.9,
-        "hit": "2/3",
-        "median_ret": 0.651,
+        "score": 98.3,
+        "hit": "3/3",
+        "median_ret": 0.655,
         "rets": [
-          -0.025,
-          1.024,
-          0.651
+          0.005,
+          1.081,
+          0.655
         ]
       },
       "quality_basis": "monthly bars + analog sample thin (n=3) but unanimous"
     },
     "6mo": {
       "window_months": 6,
-      "S": -3.6,
+      "S": -2.7,
       "P": 49,
       "quality": 0.55,
       "impact": 8,
       "signal": -0.08800000000000001,
       "analog": {
-        "score": 96.4,
+        "score": 96.1,
         "hit": "3/3",
-        "median_ret": 0.788,
+        "median_ret": 0.762,
         "rets": [
-          0.328,
-          1.742,
-          0.788
+          0.333,
+          1.682,
+          0.762
         ]
       },
       "quality_basis": "quarterly layer weakest; inputs can disagree in sign; analog windows flip (n=3)"
     },
     "1yr": {
       "window_months": 12,
-      "S": 90.4,
-      "P": 73,
+      "S": 89.6,
+      "P": 72,
       "quality": 0.6,
       "impact": 8,
-      "signal": 2.208,
+      "signal": 2.112,
       "analog": {
-        "score": 96.9,
+        "score": 96.6,
         "hit": "3/3",
-        "median_ret": 1.374,
+        "median_ret": 1.313,
         "rets": [
-          1.213,
-          1.374,
-          1.593
+          1.223,
+          1.313,
+          1.745
         ]
       },
       "quality_basis": "analogs 3/3 positive + power-law converge; n=3 is thin"
     },
     "3yr": {
       "window_months": 36,
-      "S": 91.7,
+      "S": 91.0,
       "P": 73,
       "quality": 0.5,
       "impact": 8,
@@ -115,11 +115,11 @@
       "analog": {
         "score": 99.5,
         "hit": "3/3",
-        "median_ret": 8.967,
+        "median_ret": 8.888,
         "rets": [
-          25.933,
-          8.967,
-          4.53
+          26.833,
+          8.888,
+          4.332
         ]
       },
       "quality_basis": "n=3, regime-unique tailwinds in analogs; halving effect may be attenuating"
