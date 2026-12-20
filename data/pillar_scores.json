@@ -1,11 +1,11 @@
 {
   "asof": "2026-12-20",
-  "price": 46462.3,
+  "price": 46488.3,
   "cycle_month": 32.03,
   "tape": {
     "weekly": -71.6,
     "monthly": -73.1,
-    "quarterly": -15.9
+    "quarterly": -15.8
   },
   "powerlaw": {
     "fair": 147852,
