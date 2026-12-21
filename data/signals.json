@@ -1,8 +1,8 @@
 {
   "quarterly": {
     "date": "2026-12-31",
-    "close": 46488.3,
-    "composite": -15.8,
+    "close": 44743.54,
+    "composite": -17.1,
     "composite_completed_bars": 31.1,
     "overall": "neutral",
     "overall_intensity": "Neutral",
@@ -10,45 +10,45 @@
     "indicators": [
       {
         "indicator": "Moving Averages",
-        "score": 1.4,
+        "score": 0.8,
         "call": "neutral",
         "intensity": "Neutral",
-        "why": "Price is above SMA50 ($29,754, +56%); below SMA20 ($58,414, -20%)."
+        "why": "Price is above SMA50 ($29,719, +51%); below SMA20 ($58,327, -23%)."
       },
       {
         "indicator": "RSI (14)",
-        "score": -7.1,
+        "score": -8.5,
         "call": "neutral",
         "intensity": "Neutral",
-        "why": "RSI 47.9 sits 2 pts below the 50 midline. Weak momentum, normal range."
+        "why": "RSI 47.5 sits 3 pts below the 50 midline. Weak momentum, normal range."
       },
       {
         "indicator": "MACD (12/26/9)",
-        "score": 0.3,
+        "score": 0.2,
         "call": "neutral",
         "intensity": "Neutral",
-        "why": "MACD line above zero (13,296) sets a bullish regime; histogram -2,756 shows negative momentum (sign, not direction). Regime and momentum diverge (inflection)."
+        "why": "MACD line above zero (13,157) sets a bullish regime; histogram -2,867 shows negative momentum (sign, not direction). Regime and momentum diverge (inflection)."
       },
       {
         "indicator": "Volume / OBV",
-        "score": -54.4,
+        "score": -54.9,
         "call": "bearish",
         "intensity": "Moderate",
-        "why": "Over 4 bars OBV has drifted -82,624 (~-54% of its range) and sits at 0% of range \u2014 a falling tape (distribution). Volume confirms the decline."
+        "why": "Over 4 bars OBV has drifted -84,408 (~-55% of its range) and sits at 0% of range \u2014 a falling tape (distribution). Volume confirms the decline."
       },
       {
         "indicator": "Bollinger Bands",
-        "score": -20.4,
+        "score": -23.2,
         "call": "bearish",
         "intensity": "Slight",
-        "why": "%B 0.40: price is in the lower half; band width 200% of price (expanded/high-volatility). Mid-band, indecisive."
+        "why": "%B 0.38: price is in the lower half; band width 201% of price (expanded/high-volatility). Mid-band, indecisive."
       },
       {
         "indicator": "Support/Resist",
-        "score": -44.0,
+        "score": -47.2,
         "call": "bearish",
-        "intensity": "Slight",
-        "why": "Price is 28% up its 20-bar range ($15,479-$126,272) \u2014 deep in the lower portion. Nearest resistance $69,000 (+48.4%, 1x); nearest support $15,479 (-66.7%, 1x)."
+        "intensity": "Moderate",
+        "why": "Price is 26% up its 20-bar range ($15,479-$126,272) \u2014 deep in the lower portion. Nearest resistance $69,000 (+54.2%, 1x); nearest support $15,479 (-65.4%, 1x)."
       },
       {
         "indicator": "Trendlines",
@@ -61,8 +61,8 @@
   },
   "monthly": {
     "date": "2026-12-31",
-    "close": 46488.3,
-    "composite": -73.1,
+    "close": 44743.54,
+    "composite": -74.7,
     "composite_completed_bars": -44.3,
     "overall": "bearish",
     "overall_intensity": "Strong",
@@ -70,112 +70,112 @@
     "indicators": [
       {
         "indicator": "Moving Averages",
-        "score": -84.7,
+        "score": -84.8,
         "call": "bearish",
         "intensity": "Strong",
-        "why": "Price is below SMA20 ($83,399, -44%), SMA50 ($64,726, -28%)."
+        "why": "Price is below SMA20 ($83,312, -46%), SMA50 ($64,691, -31%)."
       },
       {
         "indicator": "RSI (14)",
-        "score": -39.5,
+        "score": -41.3,
         "call": "bearish",
         "intensity": "Slight",
-        "why": "RSI 38.2 sits 12 pts below the 50 midline. Weak momentum, but not yet oversold (<30)."
+        "why": "RSI 37.6 sits 12 pts below the 50 midline. Weak momentum, but not yet oversold (<30)."
       },
       {
         "indicator": "MACD (12/26/9)",
-        "score": -96.5,
+        "score": -97.4,
         "call": "bearish",
         "intensity": "Strong",
-        "why": "MACD line below zero (-3,094) sets a bearish regime; histogram -4,527 shows negative momentum (sign, not direction). Regime and momentum aligned."
+        "why": "MACD line below zero (-3,233) sets a bearish regime; histogram -4,638 shows negative momentum (sign, not direction). Regime and momentum aligned."
       },
       {
         "indicator": "Volume / OBV",
-        "score": -37.2,
+        "score": -37.7,
         "call": "bearish",
         "intensity": "Slight",
-        "why": "Over 6 bars OBV has drifted -56,499 (~-37% of its range) and sits at 0% of range \u2014 a falling tape (distribution). Volume confirms the decline."
+        "why": "Over 6 bars OBV has drifted -57,915 (~-38% of its range) and sits at 0% of range \u2014 a falling tape (distribution). Volume confirms the decline."
       },
       {
         "indicator": "Bollinger Bands",
-        "score": -91.9,
+        "score": -95.2,
         "call": "bearish",
         "intensity": "Strong",
-        "why": "%B 0.04: price is riding/under the lower band; band width 96% of price (expanded/high-volatility). Pinned to the downside."
+        "why": "%B 0.02: price is riding/under the lower band; band width 97% of price (expanded/high-volatility). Pinned to the downside."
       },
       {
         "indicator": "Support/Resist",
-        "score": -81.8,
+        "score": -85.8,
         "call": "bearish",
         "intensity": "Strong",
-        "why": "Price is 9% up its 36-bar range ($38,505-$126,272) \u2014 deep in the lower portion. Nearest resistance $49,577 (+6.6%, 1x); nearest no support mapped."
+        "why": "Price is 7% up its 36-bar range ($38,505-$126,272) \u2014 deep in the lower portion. Nearest resistance $49,577 (+10.8%, 1x); nearest no support mapped."
       },
       {
         "indicator": "Trendlines",
         "score": -60.0,
         "call": "bearish",
         "intensity": "Moderate",
-        "why": "Price has broken BELOW its rising support trendline ($62,487, -34.4% of price). Overhead resistance line at $83,311 (falling). A break of support is bearish. (Trendlines are least-squares fits \u2014 treat as lower-confidence.)"
+        "why": "Price has broken BELOW its rising support trendline ($62,487, -39.7% of price). Overhead resistance line at $83,311 (falling). A break of support is bearish. (Trendlines are least-squares fits \u2014 treat as lower-confidence.)"
       }
     ]
   },
   "weekly": {
-    "date": "2026-12-20",
-    "close": 46488.3,
-    "composite": -71.6,
-    "composite_completed_bars": -71.0,
+    "date": "2026-12-27",
+    "close": 44743.54,
+    "composite": -71.9,
+    "composite_completed_bars": -71.6,
     "overall": "bearish",
     "overall_intensity": "Strong",
     "agreement": 6,
     "indicators": [
       {
         "indicator": "Moving Averages",
-        "score": -69.8,
+        "score": -69.9,
         "call": "bearish",
         "intensity": "Moderate",
-        "why": "Price is below SMA20 ($70,899, -34%), SMA50 ($71,291, -35%), SMA200 ($68,707, -32%). 50>200 (golden-cross structure)"
+        "why": "Price is below SMA20 ($69,889, -36%), SMA50 ($70,367, -36%), SMA200 ($68,813, -35%). 50>200 (golden-cross structure)"
       },
       {
         "indicator": "RSI (14)",
-        "score": -75.6,
+        "score": -78.8,
         "call": "bearish",
         "intensity": "Strong",
-        "why": "RSI 27.3 sits 23 pts below the 50 midline \u2014 deep oversold, capitulation watch. Weak momentum, stretched."
+        "why": "RSI 26.4 sits 24 pts below the 50 midline \u2014 deep oversold, capitulation watch. Weak momentum, stretched."
       },
       {
         "indicator": "MACD (12/26/9)",
-        "score": -99.8,
+        "score": -99.9,
         "call": "bearish",
         "intensity": "Strong",
-        "why": "MACD line below zero (-6,082) sets a bearish regime; histogram -3,641 shows negative momentum (sign, not direction). Regime and momentum aligned."
+        "why": "MACD line below zero (-7,002) sets a bearish regime; histogram -3,648 shows negative momentum (sign, not direction). Regime and momentum aligned."
       },
       {
         "indicator": "Volume / OBV",
         "score": -100.0,
         "call": "bearish",
         "intensity": "Strong",
-        "why": "Over 13 bars OBV has drifted -125,475 (~-106% of its range) and sits at 0% of range \u2014 a falling tape (distribution). Volume confirms the decline."
+        "why": "Over 13 bars OBV has drifted -130,028 (~-108% of its range) and sits at 0% of range \u2014 a falling tape (distribution). Volume confirms the decline."
       },
       {
         "indicator": "Bollinger Bands",
-        "score": -95.4,
+        "score": -90.0,
         "call": "bearish",
         "intensity": "Strong",
-        "why": "%B 0.02: price is riding/under the lower band; band width 72% of price (expanded/high-volatility). Pinned to the downside."
+        "why": "%B 0.05: price is riding/under the lower band; band width 80% of price (expanded/high-volatility). Pinned to the downside."
       },
       {
         "indicator": "Support/Resist",
-        "score": -86.7,
+        "score": -90.7,
         "call": "bearish",
         "intensity": "Strong",
-        "why": "Price is 7% up its 104-bar range ($40,782-$126,272) \u2014 deep in the lower portion. Nearest resistance $57,735 (+24.2%, 1x); nearest no support mapped."
+        "why": "Price is 5% up its 104-bar range ($40,782-$126,272) \u2014 deep in the lower portion. Nearest resistance $57,735 (+29.0%, 1x); nearest no support mapped."
       },
       {
         "indicator": "Trendlines",
         "score": 60.0,
         "call": "bullish",
         "intensity": "Moderate",
-        "why": "Price is holding above its falling support trendline ($29,491, +36.6% of price). Overhead resistance line at $68,926 (falling). Trend support intact. (Trendlines are least-squares fits \u2014 treat as lower-confidence.)"
+        "why": "Price is holding above its falling support trendline ($28,542, +36.2% of price). Overhead resistance line at $68,148 (falling). Trend support intact. (Trendlines are least-squares fits \u2014 treat as lower-confidence.)"
       }
     ]
   }
