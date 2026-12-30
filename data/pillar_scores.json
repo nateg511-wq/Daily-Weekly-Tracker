@@ -1,23 +1,23 @@
 {
   "asof": "2026-12-30",
-  "price": 48677.47,
+  "price": 48414.13,
   "cycle_month": 32.36,
   "tape": {
-    "weekly": -65.5,
-    "monthly": -71.4,
-    "quarterly": -14.5
+    "weekly": -65.8,
+    "monthly": -71.7,
+    "quarterly": -14.7
   },
   "powerlaw": {
     "fair": 148413,
     "r2": 0.961,
-    "minus1sd": 73945,
+    "minus1sd": 73944,
     "minus2sd": 36842,
-    "pct_vs_fair": -0.672,
-    "V": 80.6,
+    "pct_vs_fair": -0.674,
+    "V": 80.8,
     "fit_start_sensitivity": {
       "2011": 137437,
       "2012": 141924,
-      "2013": 124096,
+      "2013": 124095,
       "2015": 150043
     }
   },
@@ -31,7 +31,7 @@
   "windows": {
     "1mo": {
       "window_months": 1,
-      "S": -32.8,
+      "S": -33.0,
       "P": 42,
       "quality": 0.75,
       "impact": 8,
@@ -50,7 +50,7 @@
     },
     "3mo": {
       "window_months": 3,
-      "S": -5.0,
+      "S": -5.2,
       "P": 49,
       "quality": 0.7,
       "impact": 8,
@@ -69,7 +69,7 @@
     },
     "6mo": {
       "window_months": 6,
-      "S": -3.9,
+      "S": -4.1,
       "P": 49,
       "quality": 0.55,
       "impact": 8,
@@ -107,7 +107,7 @@
     },
     "3yr": {
       "window_months": 36,
-      "S": 90.1,
+      "S": 90.2,
       "P": 73,
       "quality": 0.5,
       "impact": 8,
